@@ -1,0 +1,39 @@
+
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+.container {
+    width: 600px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid black;
+    padding: 8px;
+    margin: 8px 0;
+}
+
+button {
+    padding: 5px 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.output {
+    min-height: 25px;
+    padding: 6px;
+    margin-top: 6px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
